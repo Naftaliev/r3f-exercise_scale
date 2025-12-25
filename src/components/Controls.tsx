@@ -1,11 +1,11 @@
 import { useState } from "react"
 
-type SliderProps = {
+type ControlsProps = {
         onSpeedChange: (value: number) => void
     }
 
 
-export default function Slider ({onSpeedChange}: SliderProps) {
+export default function Controls ({onSpeedChange}: ControlsProps) {
 
     const [speed, setSpeed] = useState(1)
 
@@ -17,8 +17,8 @@ export default function Slider ({onSpeedChange}: SliderProps) {
     }
 
     return (
-        <div className="slider-wrap">
-            <div className="slider">
+        <div className="controls-wrap">
+            <div className="controls">
                 <span>Current speed: {speed}</span>
                 <button className="speedButton" onClick={handleClick}>+</button>
             </div>

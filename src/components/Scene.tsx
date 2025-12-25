@@ -1,16 +1,17 @@
 import { OrbitControls } from "@react-three/drei"
-import Cube from "./Cube"
+import Heart from "./Heart"
 
 type SceneProps = {
-  cubeSpeedRef: React.MutableRefObject<number>
+  heartSpeedRef: React.MutableRefObject<number>,
+  heartScaleRef: React.MutableRefObject<number>
 }
 
-export default function Scene({cubeSpeedRef}: SceneProps) {
+export default function Scene({heartSpeedRef, heartScaleRef}: SceneProps) {
   return (
     <>
       <ambientLight intensity={0.8} />
       <directionalLight position={[5, 5, 5]} />
-      <Cube cubeSpeedRef={cubeSpeedRef}/>
+      <Heart heartSpeedRef={heartSpeedRef} heartScaleRef={heartScaleRef}/>
       <OrbitControls />
     </>
   )

@@ -1,4 +1,4 @@
-.slider-wrap {
+.controls-wrap {
   position: absolute;
   display: flex;
   justify-content: center;
@@ -7,7 +7,7 @@
   z-index: 10;
 }
 
-.slider {  
+.controls {  
   position: relative;
   display: flex;
   justify-content: space-between;
