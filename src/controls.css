@@ -18,3 +18,12 @@
   padding: 10px 14px;
   border-radius: 6px;
 }
+
+.controlGroup {
+  display: flex;
+  justify-content: center;
+}
+
+.button {
+  margin-left: 7px;
+}
